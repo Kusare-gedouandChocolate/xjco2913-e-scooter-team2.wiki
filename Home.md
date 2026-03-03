@@ -1,5 +1,5 @@
 Welcome to the xjco2913-e-scooter-team2 wiki!
-# XJCO2913 电动滑板车租赁系统 - Team <组号>
+# XJCO2913 电动滑板车租赁系统 - Team 2
 
 ## 1. 项目简介
 本项目为软件工程课程小组作业，目标是实现一个 B/S 架构的电动滑板车租赁系统，支持用户注册登录、车辆查看、预订与支付、订单管理，以及管理端配置与统计。
@@ -7,14 +7,13 @@ Welcome to the xjco2913-e-scooter-team2 wiki!
 ## 2. 团队成员与角色
 | 成员 | 角色 | 主要职责 |
 |---|---|---|
-| <成员1> | Scrum Master（轮值） | 会议组织、进度跟踪、风险协调 |
-| <成员2> | Tech Lead - Frontend | 前端架构与核心页面实现 |
-| <成员3> | Tech Lead - Backend | 后端 API 与业务逻辑实现 |
-| <成员4> | Tech Lead - Database | 数据建模、建表与查询优化 |
-| <成员5> | Testing Owner | 测试策略、CI、质量检查 |
-| <成员X> | Documentation Owner | Wiki 维护、会议纪要、文档整理 |
+| <成员X> | Scrum Master（轮值） | 会议组织、进度跟踪、风险协调 |
+| <成员1> | Tech Lead - Frontend | 前端架构与核心页面实现 |
+| <成员2> | Tech Lead - Backend | 后端 API 与业务逻辑实现 |
+| <成员3> | Tech Lead - Database | 数据建模、建表与查询优化 |
+| <成员4> | Testing Owner | 测试策略、CI、质量检查 |
+| <成员5> | Documentation Owner | Wiki 维护、会议纪要、文档整理 |
 
-> 说明：若角色一人兼任多个，请在“主要职责”中写清楚。
 
 ## 3. 快速导航
 ### Sprint 文档
