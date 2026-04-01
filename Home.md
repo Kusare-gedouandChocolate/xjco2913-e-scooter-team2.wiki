@@ -37,10 +37,10 @@ Welcome to the xjco2913-e-scooter-team2 wiki!
 - [Risks & Mitigation](Risks-and-Mitigation)
 
 ## 4. 当前 Sprint 概览
-- Current Sprint: `<Sprint 1 / Sprint 2 / Sprint 3>`
-- Sprint Goal: `<一句话写清本 Sprint 目标>`
-- Date Range: `<YYYY-MM-DD> ~ <YYYY-MM-DD>`
-- Demo Date: `<YYYY-MM-DD>`
+- Current Sprint: `<Sprint 2>`
+- Sprint Goal: `<在 Sprint 1 最小闭环基础上，补齐管理端与扩展功能，并显著提升测试与CI，为 Sprint 2 评审和后续最终演示打基础>`
+- Date Range: `<2026-3-27> ~ <2026-4-19>`
+- Demo Date: `<2026-4-16>`
 
 ## 5. 开发流程规范（团队约定）
 1. 所有开发任务必须对应一个 GitHub Issue。  
@@ -60,5 +60,6 @@ Welcome to the xjco2913-e-scooter-team2 wiki!
 | 测试与质量控制 | Testing Strategy + CI 记录 |
 
 ## 7. 最近更新记录
-- `<YYYY-MM-DD>`：更新了 `<页面/内容>`
-- `<YYYY-MM-DD>`：完成了 `<功能/测试/文档>`
+- `<2026-3-4>`：更新了 `<页面/内容>`
+- `<2026-3-28>`：完成了 `<功能/测试/文档>`
+- `<2026-4-1>`：更新了 `<页面/内容>`
